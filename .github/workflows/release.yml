@@ -25,7 +25,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [FP1, FP2, FP3, FP4, FP5, Q, R, SQ, SR, genCorners, genTel, LappyTimey, SessionLappyTimey, arp, fastest_lap, lap_position, overtakes, strategy, top_speeds]
+    workflows: [FP1, FP2, FP3, FP4, FP5, Q, R, SQ, SR, genCorners, genTel, LappyTimey, SessionLappyTimey, arp, fastest_lap, lap_position, overtakes, strategy, top_speeds, Season files]
     types: [completed]
 
 permissions:
